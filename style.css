@@ -41,10 +41,9 @@ body.dark-mode {
 body.dark-mode header {
   background-color: var(--neutral-800);
 }
-body.dark-mode .logo-text{
+body.dark-mode .logo-text {
   fill: #fff;
 }
-
 
 body.dark-mode .extension-card {
   background-color: var(--neutral-800);
@@ -105,6 +104,7 @@ input[type="checkbox"]:focus {
   box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.3);
   border: 2px solid var(--red-700);
 }
+
 .extension-container {
   display: grid;
   grid-template-columns: repeat(3, minmax(25rem, 1fr));
@@ -112,6 +112,20 @@ input[type="checkbox"]:focus {
   margin: 0 auto;
   margin-top: 2rem;
   padding: 1.6rem 1rem;
+}
+@media (max-width: 767px) {
+  header {
+    padding: 0.5rem 1rem;
+    justify-content: space-around;
+  }
+  .extension-container {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .extension-container {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 .extension-container .extension-card {
   background-color: var(--neutral-0);
